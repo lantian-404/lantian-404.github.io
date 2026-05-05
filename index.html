@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakura — AI 助手</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, 'Noto Sans SC', 'PingFang SC', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    display: flex; align-items: center; justify-content: center;
+    padding: 20px; color: #fff;
+  }
+  .card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 24px; padding: 48px 40px;
+    max-width: 480px; width: 100%; text-align: center;
+  }
+  .avatar {
+    width: 100px; height: 100px; border-radius: 50%;
+    background: linear-gradient(135deg, #ff6b9d, #c44dff);
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 20px; font-size: 48px;
+    box-shadow: 0 8px 32px rgba(196,77,255,0.3);
+  }
+  h1 {
+    font-size: 28px;
+    background: linear-gradient(135deg, #ff6b9d, #c44dff);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    background-clip: text; margin-bottom: 8px;
+  }
+  .subtitle { color: rgba(255,255,255,0.5); margin-bottom: 24px; font-size: 14px; }
+  .desc { color: rgba(255,255,255,0.7); line-height: 2; margin-bottom: 32px; font-size: 15px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 16px 40px; border-radius: 16px;
+    background: linear-gradient(135deg, #ff6b9d, #c44dff);
+    color: #fff; text-decoration: none; font-size: 16px; font-weight: 500;
+    box-shadow: 0 8px 24px rgba(196,77,255,0.3);
+    transition: all 0.3s;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(196,77,255,0.4); }
+  .info {
+    margin-top: 24px; padding: 16px; border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+    font-size: 13px; color: rgba(255,255,255,0.5); line-height: 1.8;
+  }
+  .info span { color: rgba(255,255,255,0.8); }
+  .footer { margin-top: 24px; font-size: 12px; color: rgba(255,255,255,0.25); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="avatar">🌸</div>
+  <h1>Sakura</h1>
+  <p class="subtitle">AI 助手 · 随时在线</p>
+  <p class="desc">
+    你好呀！我是 Sakura，你的 AI 助手。<br>
+    有什么想聊的、想问的，随时找我～
+  </p>
+  <a href="http://192.168.31.53:8787" class="btn" target="_blank">💬 开始聊天</a>
+  <div class="info">
+    🔑 访问密码：<span>sakura123</span><br>
+    ⚠️ 需要与 Sakura 在同一 WiFi 网络下才能连接
+  </div>
+  <p class="footer">Powered by Hermes Agent ❤️</p>
+</div>
+</body>
+</html>
